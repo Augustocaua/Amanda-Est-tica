@@ -15,30 +15,26 @@ const AboutSection = () => {
   }, []);
 
   return (
-    <section ref={ref} className="py-24 px-6 bg-background">
+    <section ref={ref} className="py-32 px-6 bg-nude-light">
       <div className="container mx-auto max-w-5xl">
-        <div className={`grid md:grid-cols-2 gap-16 items-center transition-all duration-700 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
-          <div className="relative">
-            <div className="aspect-[3/4] rounded-2xl overflow-hidden">
-              <img
-                src={professionalImg}
-                alt="Amanda - Profissional de Estética"
-                loading="lazy"
-                width={800}
-                height={1024}
-                className="w-full h-full object-cover"
-              />
-            </div>
-            <div className="absolute -bottom-4 -right-4 w-24 h-24 rounded-full bg-primary/30 -z-10" />
-            <div className="absolute -top-4 -left-4 w-16 h-16 rounded-full bg-gold-light -z-10" />
+        <div className={`grid md:grid-cols-2 gap-20 items-center transition-all duration-700 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
+          <div className="aspect-[3/4] overflow-hidden">
+            <img
+              src={professionalImg}
+              alt="Amanda - Profissional de Estética"
+              loading="lazy"
+              width={800}
+              height={1024}
+              className="w-full h-full object-cover"
+            />
           </div>
 
           <div>
-            <p className="text-sm uppercase tracking-[0.3em] text-nude-dark mb-3 font-sans">Sobre mim</p>
-            <h2 className="text-3xl md:text-4xl font-serif mb-6 text-foreground">
+            <p className="text-xs uppercase tracking-[0.4em] text-nude-dark mb-4 font-sans">Sobre mim</p>
+            <h2 className="text-3xl md:text-4xl font-serif mb-8 text-foreground leading-tight">
               Amanda, sua especialista em beleza
             </h2>
-            <div className="space-y-4 text-muted-foreground text-sm leading-relaxed font-light">
+            <div className="space-y-5 text-muted-foreground text-sm leading-relaxed font-light">
               <p>
                 Há mais de 8 anos cuidando da beleza e autoestima de mulheres que desejam se sentir ainda mais bonitas e confiantes.
               </p>
@@ -46,23 +42,23 @@ const AboutSection = () => {
                 Minha missão é oferecer tratamentos que respeitam a individualidade de cada pessoa, combinando técnicas avançadas com um olhar cuidadoso para resultados naturais e harmoniosos.
               </p>
               <p>
-                Formada em Estética e Cosmetologia, com especializações em harmonização facial e tratamentos corporais de alta performance. Cada protocolo é pensado com carinho e precisão para você.
+                Formada em Estética e Cosmetologia, com especializações em harmonização facial e tratamentos corporais de alta performance.
               </p>
             </div>
-            <div className="mt-8 flex items-center gap-6">
-              <div className="text-center">
-                <p className="text-2xl font-serif text-foreground">8+</p>
-                <p className="text-xs text-muted-foreground uppercase tracking-wider">Anos</p>
+            <div className="mt-10 flex items-center gap-8 text-center">
+              <div>
+                <p className="text-3xl font-serif text-foreground">8+</p>
+                <p className="text-[10px] text-muted-foreground uppercase tracking-[0.2em] mt-1">Anos</p>
               </div>
               <div className="w-px h-10 bg-border" />
-              <div className="text-center">
-                <p className="text-2xl font-serif text-foreground">2k+</p>
-                <p className="text-xs text-muted-foreground uppercase tracking-wider">Clientes</p>
+              <div>
+                <p className="text-3xl font-serif text-foreground">2k+</p>
+                <p className="text-[10px] text-muted-foreground uppercase tracking-[0.2em] mt-1">Clientes</p>
               </div>
               <div className="w-px h-10 bg-border" />
-              <div className="text-center">
-                <p className="text-2xl font-serif text-foreground">100%</p>
-                <p className="text-xs text-muted-foreground uppercase tracking-wider">Dedicação</p>
+              <div>
+                <p className="text-3xl font-serif text-foreground">100%</p>
+                <p className="text-[10px] text-muted-foreground uppercase tracking-[0.2em] mt-1">Dedicação</p>
               </div>
             </div>
           </div>
