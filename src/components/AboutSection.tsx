@@ -45,22 +45,6 @@ const AboutSection = () => {
                 Formada em Estética e Cosmetologia, com especializações em harmonização facial e tratamentos corporais de alta performance.
               </p>
             </div>
-            <div className="mt-10 flex items-center gap-8 text-center">
-              <div>
-                <p className="text-3xl font-serif text-foreground">8+</p>
-                <p className="text-[10px] text-muted-foreground uppercase tracking-[0.2em] mt-1">Anos</p>
-              </div>
-              <div className="w-px h-10 bg-border" />
-              <div>
-                <p className="text-3xl font-serif text-foreground">2k+</p>
-                <p className="text-[10px] text-muted-foreground uppercase tracking-[0.2em] mt-1">Clientes</p>
-              </div>
-              <div className="w-px h-10 bg-border" />
-              <div>
-                <p className="text-3xl font-serif text-foreground">100%</p>
-                <p className="text-[10px] text-muted-foreground uppercase tracking-[0.2em] mt-1">Dedicação</p>
-              </div>
-            </div>
           </div>
         </div>
       </div>
