@@ -33,11 +33,11 @@ const ServicesSection = () => {
   }, []);
 
   return (
-    <section ref={ref} className="py-32 px-6 bg-nude-light">
+    <section ref={ref} className="py-20 sm:py-24 md:py-28 lg:py-32 px-4 sm:px-6 bg-nude-light">
       <div className="container mx-auto max-w-3xl">
-        <div className={`text-center mb-20 transition-all duration-700 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
+        <div className={`text-center mb-12 sm:mb-16 lg:mb-20 transition-all duration-700 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
           <p className="text-xs uppercase tracking-[0.4em] text-nude-dark mb-4 font-sans">Serviços</p>
-          <h2 className="text-3xl md:text-4xl font-serif text-foreground">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-serif text-foreground">
             Cuidados que transformam
           </h2>
         </div>
@@ -46,11 +46,11 @@ const ServicesSection = () => {
           {services.map((s, i) => (
             <div
               key={i}
-              className={`py-10 transition-all duration-700 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
+              className={`py-8 sm:py-10 transition-all duration-700 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
               style={{ transitionDelay: `${i * 120}ms` }}
             >
               <h3 className="text-xl md:text-2xl font-serif mb-3 text-foreground">{s.title}</h3>
-              <p className="text-muted-foreground text-sm leading-relaxed font-light max-w-lg">{s.description}</p>
+              <p className="text-muted-foreground text-sm sm:text-base leading-relaxed font-light max-w-lg">{s.description}</p>
             </div>
           ))}
         </div>

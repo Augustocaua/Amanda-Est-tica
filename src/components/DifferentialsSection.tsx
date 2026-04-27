@@ -21,27 +21,27 @@ const DifferentialsSection = () => {
   }, []);
 
   return (
-    <section ref={ref} className="py-32 px-6 bg-background">
+    <section ref={ref} className="py-20 sm:py-24 md:py-28 lg:py-32 px-4 sm:px-6 bg-background">
       <div className="container mx-auto max-w-3xl">
-        <div className={`text-center mb-20 transition-all duration-700 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
-          <p className="text-xs uppercase tracking-[0.4em] text-nude-dark mb-4 font-sans">Por que nos escolher</p>
-          <h2 className="text-3xl md:text-4xl font-serif text-foreground">
+        <div className={`text-center mb-12 sm:mb-16 lg:mb-20 transition-all duration-700 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
+          <p className="text-xs uppercase tracking-[0.25em] sm:tracking-[0.4em] text-nude-dark mb-4 font-sans">Por que nos escolher</p>
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-serif text-foreground">
             Nossos diferenciais
           </h2>
         </div>
 
-        <div className="space-y-8">
+        <div className="space-y-6 sm:space-y-8">
           {items.map((item, i) => (
             <div
               key={i}
-              className={`flex items-center gap-6 transition-all duration-700 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
+              className={`flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-6 transition-all duration-700 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
               style={{ transitionDelay: `${i * 150}ms` }}
             >
-              <span className="text-xs text-nude-dark font-sans tracking-wider w-8 flex-shrink-0">
+              <span className="text-xs text-nude-dark font-sans tracking-wider w-full sm:w-8 flex-shrink-0">
                 0{i + 1}
               </span>
-              <div className="h-px flex-1 bg-border" />
-              <p className="text-foreground text-base md:text-lg font-serif flex-shrink-0">
+              <div className="hidden sm:block h-px flex-1 bg-border" />
+              <p className="text-foreground text-base sm:text-lg font-serif leading-snug break-words min-w-0">
                 {item}
               </p>
             </div>
